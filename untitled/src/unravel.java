@@ -9,7 +9,7 @@ public class unravel {
         String numeroString = String.valueOf(numero);
 
         System.out.println("=================================");
-        System.out.println("  JUEGO DE ADIVINAR EL NÚMERO");
+        System.out.println("            UNRAVEL              ");
         System.out.println("=================================");
         System.out.println("Adivina el número de 4 dígitos");
         System.out.println("Correctos = dígito y posición correcta");
